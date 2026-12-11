@@ -1,0 +1,17 @@
+query,model,candidates,postings,median_us,p95_us,top_titles
+hash table collision resolution,keyword,24,43,6.88,7.1,Linear probing | Open addressing | Perfect hash function | Hash collision | Hash function
+hash table collision resolution,tfidf,24,43,11.08,11.62,Perfect hash function | Linear probing | Hash collision | Open addressing | Hash function
+binary search sorted array,keyword,77,117,18.55,19.11,Binary search | Binary search tree | Heap (data structure) | Associative array | B-tree
+binary search sorted array,tfidf,77,117,28.69,31.18,Binary search | Binary search tree | Suffix array | Dynamic array | Binary heap
+shortest path weighted graph,keyword,35,60,8.92,9.07,A* search algorithm | Bellman–Ford algorithm | Dijkstra's algorithm | Shortest path problem | Floyd–Warshall algorithm
+shortest path weighted graph,tfidf,35,60,14.36,14.54,Shortest path problem | A* search algorithm | Dijkstra's algorithm | Floyd–Warshall algorithm | Bellman–Ford algorithm
+breadth first search traversal,keyword,70,97,16.43,16.54,A* search algorithm | Binary search tree | Breadth-first search | Queue (abstract data type) | Array (data structure)
+breadth first search traversal,tfidf,70,97,24.59,26.24,Graph traversal | Breadth-first search | Queue (abstract data type) | Doubly linked list | Binary search tree
+stable sorting merge sort,keyword,25,56,7.33,7.43,Insertion sort | Merge sort | Quicksort | Timsort | Bubble sort
+stable sorting merge sort,tfidf,25,56,12.29,12.51,Merge sort | External sorting | Timsort | Quicksort | Insertion sort
+dynamic programming knapsack,keyword,32,36,7.52,7.64,Backtracking | Dynamic array | Dynamic programming | Greedy algorithm | Abstract data type
+dynamic programming knapsack,tfidf,32,36,11.28,12.21,Knapsack problem | Dynamic array | Dynamic programming | Dynamic connectivity | Greedy algorithm
+inverted index document ranking,keyword,14,18,4.25,4.4,Inverted index | Okapi BM25 | Tf–idf | Array (data structure) | Cosine similarity
+inverted index document ranking,tfidf,14,18,6.83,7.13,Inverted index | Tf–idf | Okapi BM25 | Database index | Search engine indexing
+tf idf cosine similarity,keyword,5,8,2.75,2.84,Cosine similarity | Okapi BM25 | Tf–idf | Edit distance | Travelling salesman problem
+tf idf cosine similarity,tfidf,5,8,4.14,4.27,Cosine similarity | Tf–idf | Okapi BM25 | Edit distance | Travelling salesman problem
